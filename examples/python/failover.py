@@ -24,7 +24,6 @@ PROVIDERS = [
     ("OpenRouter", "https://openrouter.ai/api/v1", "OPENROUTER_API_KEY", "google/gemma-4-31b-it:free"),
     ("NVIDIA NIM", "https://integrate.api.nvidia.com/v1", "NVIDIA_API_KEY", "z-ai/glm-5.3-flash"),
     ("Z.AI", "https://api.z.ai/api/paas/v4", "ZAI_API_KEY", "glm-4.7-flash"),
-    ("BlockRun (no key)", "https://blockrun.ai/api/v1", None, "nvidia/nemotron-3.5-lightning"),
 ]
 
 COOLDOWN_SECONDS = 60

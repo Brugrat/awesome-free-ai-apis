@@ -14,7 +14,6 @@ Runnable, minimal, no frameworks. Each file says which free key it needs at the 
 | [`python/embeddings.py`](python/embeddings.py) | Free embeddings + tiny semantic search | nothing (OVH anonymous) or `OVH_API_KEY` |
 | [`node/basic.mjs`](node/basic.mjs) | The smallest call in Node.js | `OPENROUTER_API_KEY` |
 | [`curl.sh`](curl.sh) | Hit several providers from the terminal | any keys you have |
-| [`claude-code/settings.free.json`](claude-code/settings.free.json) | Claude Code on a free Anthropic-compatible provider | a free Z.AI key |
 | [`claude-code/litellm-config.yaml`](claude-code/litellm-config.yaml) | One local endpoint, four free providers, failover, works in Claude Code | any keys you have |
 
 ```bash

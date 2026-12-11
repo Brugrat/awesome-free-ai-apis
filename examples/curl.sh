@@ -13,8 +13,6 @@ ask() { # name base_url key model
   echo
 }
 
-# No key needed
-ask "BlockRun" "https://blockrun.ai/api/v1" "" "nvidia/nemotron-3.5-lightning"
 
 [ -n "${GROQ_API_KEY:-}" ]       && ask "Groq" "https://api.groq.com/openai/v1" "$GROQ_API_KEY" "openai/gpt-oss-120b"
 [ -n "${GEMINI_API_KEY:-}" ]     && ask "Google AI Studio" "https://generativelanguage.googleapis.com/v1beta/openai" "$GEMINI_API_KEY" "gemini-3.8-flash"
